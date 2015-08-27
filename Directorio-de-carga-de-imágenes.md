@@ -1,0 +1,1 @@
+El parámetros **dir_images** apunta al directorio **listados/**
